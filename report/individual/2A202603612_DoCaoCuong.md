@@ -5,7 +5,7 @@
 - Họ và tên: Đỗ Cao Cường
 - MSSV: 2A202603612
 - Lớp: K5 · L3/L4 · Track2 · Day18
-- Repo bài nộp: `K5-L3L4-Track2-Day18-DoCaoCuong-2A202603612-Data-Pipelines` (tên thư mục local; cần đối chiếu với tên repo GitHub trước khi nộp LMS)
+- Repo bài nộp: `K5-L3L4-Track2-Day18-DoCaoCuong-2A202603612-Data-Pipelines`
 - Commit được nộp: `ac76e77` (M5, chứa log). Các commit theo milestone: M1 `ce1bfbc`, M2 `aa5bba9`, M3 `8dbb0c1`, M4 `0adb76e`, M5 `ac76e77`.
 - Môi trường: Python 3.14.8, macOS 27.0.1, pytest 8.4.2 (`.venv`, cài từ `lab/config/requirements.txt`).
 
